@@ -1,26 +1,86 @@
 @import "tailwindcss";
 
+/* GitLab-inspired: orange accent, clean grays */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fafafa;
+  --foreground: #303030;
+  --card: #ffffff;
+  --card-foreground: #303030;
+  --primary: #fc6d26;
+  --primary-foreground: #ffffff;
+  --secondary: #f0f0f0;
+  --secondary-foreground: #303030;
+  --muted: #f0f0f0;
+  --muted-foreground: #707070;
+  --accent: #fff5f0;
+  --accent-foreground: #c34d24;
+  --destructive: #d9544f;
+  --destructive-foreground: #ffffff;
+  --border: #dbdbdb;
+  --input: #dbdbdb;
+  --ring: #fc6d26;
+  --radius: 0.25rem;
+  --navbar: #ffffff;
+  --navbar-border: #dbdbdb;
+  --sidebar: #fafafa;
+  --sidebar-border: #dbdbdb;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-sans);
   --font-mono: var(--font-geist-mono);
+  --radius-sm: 0.125rem;
+  --radius-md: var(--radius);
+  --radius-lg: 0.375rem;
+  --radius-xl: 0.5rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.dark {
+  --background: #1d1d1d;
+  --foreground: #e0e0e0;
+  --card: #252525;
+  --card-foreground: #e0e0e0;
+  --primary: #e24329;
+  --primary-foreground: #ffffff;
+  --secondary: #373737;
+  --secondary-foreground: #e0e0e0;
+  --muted: #373737;
+  --muted-foreground: #909090;
+  --accent: #3d2822;
+  --accent-foreground: #fcaa76;
+  --destructive: #d9544f;
+  --destructive-foreground: #ffffff;
+  --border: #4a4a4a;
+  --input: #4a4a4a;
+  --ring: #e24329;
+  --navbar: #252525;
+  --navbar-border: #4a4a4a;
+  --sidebar: #1d1d1d;
+  --sidebar-border: #4a4a4a;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-size: 14px;
+  line-height: 1.5;
 }
